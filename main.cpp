@@ -34,18 +34,39 @@ void reverse_text() {
     (void)rev;
 }
 
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int amber_quartz();
-extern "C" void placid_quartz();
-extern "C" void amber_ripple();
-extern "C" void misty_thicket();
+extern "C" void cobalt_meadow();
+extern "C" void cobalt_kite();
+extern "C" void lucid_thorn();
 
 int main() {
     merge_text();
     greatest_divisor();
     parity_count();
     reverse_text();
-    placid_quartz();
-    amber_ripple();
-    misty_thicket();
+    digit_sum();
+    divisor_count();
+    cobalt_meadow();
+    cobalt_kite();
+    lucid_thorn();
     return amber_quartz();
 }
